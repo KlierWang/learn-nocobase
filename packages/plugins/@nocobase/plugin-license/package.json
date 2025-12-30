@@ -1,0 +1,19 @@
+{
+  "name": "@nocobase/plugin-license",
+  "version": "1.9.32",
+  "main": "dist/server/index.js",
+  "displayName": "License settings",
+  "displayName.ru-RU": "Настройки лицензии",
+  "displayName.zh-CN": "授权设置",
+  "description": "Instance ID and license key settings",
+  "description.ru-RU": "Настройка идентификатора экземпляра и ключа лицензии",
+  "description.zh-CN": "实例 ID 和授权密钥设置",
+  "peerDependencies": {
+    "@nocobase/client": "1.x",
+    "@nocobase/server": "1.x",
+    "@nocobase/test": "1.x"
+  },
+  "scripts": {
+    "ts:env": "tsc -p tsconfig.env.json"
+  }
+}

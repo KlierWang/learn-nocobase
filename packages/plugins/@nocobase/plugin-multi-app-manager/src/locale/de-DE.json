@@ -1,0 +1,18 @@
+{
+  "An independent JWT secret ensures data and session isolation from other applications.": "An independent JWT secret ensures data and session isolation from other applications.",
+  "App ID": "App-ID",
+  "App display name": "App-Anzeigename",
+  "Applications": "Anwendungen",
+  "Authentication options": "Authentication options",
+  "Auto start": "Automatischer Start",
+  "Automatically generate a JWT secret": "Automatically generate a JWT secret",
+  "Custom domain": "Benutzerdefinierte Domain",
+  "JWT secret": "JWT secret",
+  "Manage applications": "Anwendungen verwalten",
+  "Multi-app manager": "Multi-App-Manager",
+  "Pin to menu": "An Menü anheften",
+  "Standalone deployment": "Eigenständige Bereitstellung",
+  "Start mode": "Startmodus",
+  "Start on first visit": "Beim ersten Besuch starten",
+  "Start with main application": "Mit Hauptanwendung starten"
+}
